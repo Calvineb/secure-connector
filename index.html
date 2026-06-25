@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f4ed" />
+    <title>Secure Connector Statement of the Day</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <p class="eyebrow">Secure Connector</p>
+        <h1>Statement of the Day</h1>
+      </header>
+
+      <nav class="menu" aria-label="Primary navigation">
+        <button class="menu-button is-active" type="button" data-view="today" aria-current="page">Today</button>
+        <button class="menu-button" type="button" data-view="all">All Statements</button>
+      </nav>
+
+      <section class="view is-visible" id="today-view" aria-labelledby="today-title">
+        <article class="statement-card">
+          <p class="date-label" id="today-date"></p>
+          <h2 id="today-title">Today's Statement</h2>
+          <p class="statement-number" id="today-number"></p>
+          <p class="statement-text" id="today-statement"></p>
+        </article>
+      </section>
+
+      <section class="view" id="all-view" aria-labelledby="all-title">
+        <div class="list-heading">
+          <h2 id="all-title">All Statements</h2>
+          <p>Read through the complete monthly cycle.</p>
+        </div>
+        <ol class="statement-list" id="statement-list"></ol>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
